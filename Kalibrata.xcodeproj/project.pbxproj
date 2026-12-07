@@ -1,0 +1,38 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  AA0000000000000000000001 = {isa = PBXProject; attributes = {LastUpgradeCheck = 1640; TargetAttributes = {AA0000000000000000000002 = {CreatedOnToolsVersion = 16.4; }; }; }; buildConfigurationList = AA0000000000000000000003; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, tr); mainGroup = AA0000000000000000000004; productRefGroup = AA0000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (AA0000000000000000000002); };
+  AA0000000000000000000002 = {isa = PBXNativeTarget; buildConfigurationList = AA0000000000000000000006; buildPhases = (AA0000000000000000000007, AA0000000000000000000008, AA0000000000000000000009); buildRules = (); dependencies = (); name = Kalibrata; productName = Kalibrata; productReference = AA000000000000000000000A; productType = "com.apple.product-type.application"; };
+  AA0000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (AA000000000000000000000B, AA000000000000000000000C); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+  AA0000000000000000000004 = {isa = PBXGroup; children = (AA000000000000000000000D, AA0000000000000000000005); sourceTree = "<group>"; };
+  AA0000000000000000000005 = {isa = PBXGroup; children = (AA000000000000000000000A); name = Products; sourceTree = "<group>"; };
+  AA0000000000000000000006 = {isa = XCConfigurationList; buildConfigurations = (AA000000000000000000000E, AA000000000000000000000F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+  AA0000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (AA0000000000000000000011, AA0000000000000000000012, AA0000000000000000000013, AA0000000000000000000014, AA0000000000000000000015, AA0000000000000000000016, AA0000000000000000000017); runOnlyForDeploymentPostprocessing = 0; };
+  AA0000000000000000000008 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  AA0000000000000000000009 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  AA000000000000000000000A = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kalibrata.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  AA000000000000000000000B = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; }; name = Debug; };
+  AA000000000000000000000C = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; MACOSX_DEPLOYMENT_TARGET = 13.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; }; name = Release; };
+  AA000000000000000000000D = {isa = PBXGroup; children = (AA0000000000000000000018, AA0000000000000000000019, AA000000000000000000001A, AA000000000000000000001B, AA000000000000000000001C, AA000000000000000000001D, AA000000000000000000001E); path = Sources/Kalibrata; sourceTree = "<group>"; };
+  AA000000000000000000000E = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Kalibrata"; PRODUCT_BUNDLE_IDENTIFIER = com.kalibrata.app; PRODUCT_NAME = Kalibrata; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; }; name = Debug; };
+  AA000000000000000000000F = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Kalibrata"; PRODUCT_BUNDLE_IDENTIFIER = com.kalibrata.app; PRODUCT_NAME = Kalibrata; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; }; name = Release; };
+  AA0000000000000000000011 = {isa = PBXBuildFile; fileRef = AA0000000000000000000018; };
+  AA0000000000000000000012 = {isa = PBXBuildFile; fileRef = AA0000000000000000000019; };
+  AA0000000000000000000013 = {isa = PBXBuildFile; fileRef = AA000000000000000000001A; };
+  AA0000000000000000000014 = {isa = PBXBuildFile; fileRef = AA000000000000000000001B; };
+  AA0000000000000000000015 = {isa = PBXBuildFile; fileRef = AA000000000000000000001C; };
+  AA0000000000000000000016 = {isa = PBXBuildFile; fileRef = AA000000000000000000001D; };
+  AA0000000000000000000017 = {isa = PBXBuildFile; fileRef = AA000000000000000000001E; };
+  AA0000000000000000000018 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+  AA0000000000000000000019 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KalibrataApp.swift; sourceTree = "<group>"; };
+  AA000000000000000000001A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+  AA000000000000000000001B = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+  AA000000000000000000001C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseEventEngine.swift; sourceTree = "<group>"; };
+  AA000000000000000000001D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsStore.swift; sourceTree = "<group>"; };
+  AA000000000000000000001E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutSender.swift; sourceTree = "<group>"; };
+ };
+ rootObject = AA0000000000000000000001;
+}
